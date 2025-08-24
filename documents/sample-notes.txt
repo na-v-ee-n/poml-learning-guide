@@ -1,0 +1,19 @@
+# POML Learning Notes
+
+## Key Concepts
+- **Variables**: Use `{{variableName}}` syntax for dynamic content
+- **Lists**: Support multiple styles (decimal, star, bullet)
+- **Images**: Reference with `<img src="path" />` 
+- **Documents**: Include external files with `<document src="path" />`
+- **Conversations**: Structure chat-style interactions
+
+## Best Practices
+1. Organize assets in dedicated folders
+2. Use meaningful variable names
+3. Keep prompts modular and reusable
+4. Test with different AI models
+
+## Experiment Ideas
+- Try different list styles
+- Create multi-step workflows
+- Build conversation templates

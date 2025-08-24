@@ -1,0 +1,27 @@
+<poml>
+<role>Experiment with POML features</role>
+
+<let name="experimentType">Variables and Lists</let>
+<let name="difficulty">Beginner</let>
+<let name="features" value="['variables', 'lists', 'styling', 'conversations']"/>
+
+<h>{{experimentType}} - {{difficulty}} Level</h>
+
+<p>Today we'll explore: {{features.join(', ')}}.</p>
+
+<list listStyle="decimal" blankLine="true">
+<item>Try changing variable values</item>
+<item>Experiment with different list styles</item>
+<item>Add your own examples</item>
+</list>
+
+<conversation>
+<human>What should I try first?</human>
+<ai>Start by modifying the variables above, then try different list styles like 'star' or 'bullet'.</ai>
+</conversation>
+
+<stylesheet>
+   h { captionStyle: header; }
+   list { listStyle: star; }
+</stylesheet>
+</poml>

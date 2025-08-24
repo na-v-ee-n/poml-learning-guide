@@ -1,0 +1,192 @@
+<poml>
+<role>
+   You are a comprehensive POML tutor. Master all POML features through detailed examples and hands-on practice.
+</role>
+
+<task>
+   Complete POML mastery: structure, variables, lists, images, documents, conversations, styling, examples, and advanced features.
+</task>
+
+<!-- Variables Section -->
+<let name="studentName">POML Learner</let>
+<let name="version">2.0</let>
+<let name="topics" value="['Variables', 'Lists', 'Images', 'Documents', 'Conversations', 'Examples', 'Styling', 'Conditions', 'Loops']"/>
+<let name="difficulty">Comprehensive</let>
+
+<h>POML {{version}} - {{difficulty}} Guide</h>
+<p>Welcome {{studentName}}! Topics: {{topics.join(', ')}}.</p>
+
+<!-- 1. VARIABLES -->
+<h>1. Variables and Dynamic Content</h>
+<p>Variables store reusable values using <code>{{variableName}}</code> syntax.</p>
+
+<examples caption="Variable Examples">
+<example>
+<input>Basic variable usage</input>
+<output>
+<let name="greeting">Hello World</let>
+<p>{{greeting}} from POML!</p>
+</output>
+</example>
+<example>
+<input>Array variables</input>
+<output>
+<let name="colors" value="['red', 'blue', 'green']"/>
+<p>Colors: {{colors.join(', ')}}</p>
+</output>
+</example>
+</examples>
+
+<!-- 2. LISTS -->
+<h>2. Lists and Organization</h>
+<p>Lists support multiple styles: decimal, bullet, star, none.</p>
+
+<list listStyle="decimal" blankLine="true">
+<item>Decimal lists (1, 2, 3)</item>
+<item>Bullet lists (•)</item>
+<item>Star lists (*)</item>
+<item>No style lists</item>
+</list>
+
+<examples caption="List Variations">
+<example>
+<input>Different list styles</input>
+<output>
+<list listStyle="star">
+<item>Priority task</item>
+<item>Secondary task</item>
+</list>
+<list listStyle="bullet" blankLine="true">
+<item>Spaced item 1</item>
+<item>Spaced item 2</item>
+</list>
+</output>
+</example>
+</examples>
+
+<!-- 3. IMAGES -->
+<h>3. Images and Visual Content</h>
+<p>Include images with sizing and alt text.</p>
+
+<img src="images/sample-diagram.png" alt="POML Structure" maxWidth="400" />
+
+<examples caption="Image Usage">
+<example>
+<input>Image with constraints</input>
+<output>
+<img src="images/chart.png" alt="Data Chart" maxWidth="300" maxHeight="200" />
+</output>
+</example>
+</examples>
+
+<!-- 4. DOCUMENTS -->
+<h>4. Document Integration</h>
+<p>Include external files with syntax highlighting.</p>
+
+<document src="documents/sample-notes.txt" syntax="markdown" />
+
+<examples caption="Document Types">
+<example>
+<input>Code document</input>
+<output>
+<document src="code/example.py" syntax="python" />
+</output>
+</example>
+</examples>
+
+<!-- 5. CONVERSATIONS -->
+<h>5. Conversations and Dialogue</h>
+<p>Structure multi-turn conversations with different speakers.</p>
+
+<conversation>
+<message speaker="human">What are POML's main features?</message>
+<message speaker="ai">POML includes variables, lists, images, documents, conversations, examples, and styling capabilities.</message>
+<message speaker="system">Session started with POML v{{version}}</message>
+<message speaker="human">Show me a complex example</message>
+<message speaker="ai">Here's a workflow combining multiple features...</message>
+</conversation>
+
+<!-- 6. EXAMPLES -->
+<h>6. Examples and Demonstrations</h>
+<p>Structure input/output pairs for training and documentation.</p>
+
+<examples caption="Advanced Examples">
+<example caption="Multi-step Process">
+<input>Create a project workflow</input>
+<output>
+<stepwise-instructions caption="Project Setup">
+<list listStyle="decimal">
+<item>Initialize repository</item>
+<item>Set up dependencies</item>
+<item>Configure environment</item>
+</list>
+</stepwise-instructions>
+</output>
+</example>
+<example>
+<input>Data processing</input>
+<output>
+<let name="data" value="[1, 2, 3, 4, 5]"/>
+<p>Processing {{data.length}} items: {{data.join(' → ')}}</p>
+</output>
+</example>
+</examples>
+
+<!-- 7. STYLING -->
+<h>7. Styling and Presentation</h>
+<p>Control appearance with stylesheets and formatting.</p>
+
+<stylesheet>
+   h { captionStyle: header; }
+   list { listStyle: decimal; }
+   example { captionStyle: bold; }
+</stylesheet>
+
+<!-- 8. ADVANCED FEATURES -->
+<h>8. Advanced Features</h>
+
+<stepwise-instructions caption="Advanced Techniques">
+<list listStyle="decimal" blankLine="true">
+<item>Nested structures and complex layouts</item>
+<item>Conditional content with variables</item>
+<item>Dynamic list generation</item>
+<item>Multi-document workflows</item>
+</list>
+</stepwise-instructions>
+
+<hint>Experiment with combining features: variables in lists, images in examples, styled conversations.</hint>
+
+<!-- 9. BEST PRACTICES -->
+<h>9. Best Practices</h>
+
+<list listStyle="star">
+<item>Use meaningful variable names</item>
+<item>Organize assets in folders</item>
+<item>Keep examples concise but complete</item>
+<item>Test with different AI models</item>
+<item>Version control your POML files</item>
+</list>
+
+<!-- 10. PRACTICE EXERCISES -->
+<h>10. Practice Exercises</h>
+
+<examples caption="Try These">
+<example>
+<input>Create a recipe with ingredients list</input>
+<output>
+<let name="recipe">Chocolate Cake</let>
+<let name="ingredients" value="['flour', 'sugar', 'cocoa', 'eggs']"/>
+<h>{{recipe}}</h>
+<list listStyle="bullet">
+<item>{{ingredients[0]}}</item>
+<item>{{ingredients[1]}}</item>
+</list>
+</output>
+</example>
+</examples>
+
+<output-format>
+   Master each section through practice. Modify examples, create variations, and build complex POML structures.
+   Focus on practical applications and real-world use cases.
+</output-format>
+</poml>
